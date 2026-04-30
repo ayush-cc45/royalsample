@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUcAF | The Sensory Sommelier</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="dist/styles.css?v=20260429" rel="stylesheet"/>
+<style>
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.glass-nav {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.text-glow {
+  text-shadow: 0 0 20px rgba(173, 50, 51, 0.2);
+}
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.scroll-animate.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+</style>
+<script src="script.js" defer></script>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<a class="text-2xl font-serif tracking-tighter text-[#ad3233]" href="#">LUcAF</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#ad3233] font-bold border-b-2 border-[#ad3233] pb-1 hover:text-[#ad3233] transition-colors" href="#experience">Experience</a>
+<a class="text-[#211a1a] font-medium hover:text-[#ad3233] transition-colors" href="#menu">Menu</a>
+<a class="text-[#211a1a] font-medium hover:text-[#ad3233] transition-colors" href="#gallery">Gallery</a>
+<a class="text-[#211a1a] font-medium hover:text-[#ad3233] transition-colors" href="#about">About</a>
+</div>
+<button class="hidden md:block bg-primary-container text-on-primary px-8 py-2.5 rounded-full font-bold hover:shadow-lg hover:shadow-primary/20 transition-all" id="bookTableBtn">Book a Table</button>
+<button class="md:hidden bg-primary-container text-on-primary px-4 py-2 rounded-full font-bold text-sm" id="bookTableBtnMobile">Book a Table</button>
+<button id="mobileMenuToggle" class="md:hidden text-[#ad3233]">
+<span class="material-symbols-outlined !text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<header class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-on-surface/40 z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover" width="1920" height="1080" fetchpriority="high" alt="cinematic wide shot of a luxury minimalist cafe interior with marble tables, soft warm sunlight, and premium coffee equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf8HgafxrmYPidSn5P_QH_9Zpe8epAV_xywyh3mOyiguwGwjfdcLu2azEIBCG0q5_y9uLJhxJbrkPz5c69Xh9evHTMkkPJNhkLvJRNZCY_wOf5xG8f9jSJVKixTtkFqHpe-x1Qi6GbY1TPG19f2502n5qct7i-bwmHkbeep41begx_Vc29iw0R5abO3G9DZiN4JZmJuKnVOZ295PTtMyVQtR-bpXyJhRgJft1DRT1VuNfOwfTYyBxqSeU9ihUw0WgKEqkZeUXK"/>
+<div class="relative z-20 text-center px-6 max-w-4xl">
+<p class="text-secondary-fixed font-label tracking-[0.3em] uppercase mb-4">Where Coffee Meets Art</p>
+<h1 class="text-5xl md:text-8xl font-headline text-surface mb-6 leading-tight">Welcome to LUcAF</h1>
+<p class="text-xl md:text-2xl text-surface-container font-light mb-12 max-w-2xl mx-auto">An immersive cafe experience crafted with passion, elegance, and the fine art of the sommelier.</p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<a class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold text-lg hover:bg-primary-container transition-all" href="#menu">Explore Menu</a>
+<a class="bg-surface/10 backdrop-blur-md text-surface border border-surface/30 px-10 py-4 rounded-full font-bold text-lg hover:bg-surface/20 transition-all" href="#contact">Visit Us</a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce text-surface/60">
+<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+</div>
+</header>
+<section class="py-24 px-6 bg-surface" id="about">
+<div class="max-w-4xl mx-auto text-center">
+<div class="mb-12 inline-block">
+<img class="w-32 h-32 rounded-full object-cover mx-auto shadow-xl ring-4 ring-surface-container" width="128" height="128" loading="lazy" alt="circular minimalist gold foil brand logo badge for LUcAF cafe against a soft cream background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBNaHMFYHp8_wp228Sl3lIWscC5gn2bqP0d1lbrSt52ctm7Kcdp9IQtBvYe2OLS9-vOuK0Q8Ufg0bEvdLaO6unRRfvZ8x2-4dwrQQkElNng0q6D-nhw4Ix-syMc9vPZbgg01E0l7hK9d_WBF8JZm0GjtpbkImaJYwQPu7R7T-GWbMHIAwoYOEtPzEV8bE6dX_AeTzF1fCcxh4AUrj1jJyXJX2_fxkRp0hZLEvUEgcnBRhkmUQUdmR4HiGUtvr8JCPUDZPkZwIu"/>
+</div>
+<h2 class="text-4xl md:text-5xl font-headline text-primary mb-8">The Essence of LUcAF</h2>
+<p class="text-xl md:text-2xl font-body text-on-surface-variant leading-relaxed mb-8">In the heart of the city, we created a sanctuary where the clock slows down. LUcAF isn't just a cafe; it's a curated journey of the senses. Inspired by the meticulous nature of a sommelier, every bean is selected for its story, and every cup is poured with intention.</p>
+<div class="h-px w-24 bg-outline-variant mx-auto"></div>
+</div>
+</section>
+<section class="relative py-32 overflow-hidden bg-surface-container-low" id="experience">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-3xl -rotate-2 group-hover:rotate-0 transition-transform duration-700"></div>
+<img class="relative w-full aspect-[4/5] object-cover rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]" width="600" height="750" loading="lazy" alt="close-up of a perfectly poured latte with intricate heart art on a dark marble table with a single rose petal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCswAev-gjBTtlO1TqM-xPyc5LExOqdgpyO8U9w0AyV2mOiNOPF2FI9tWkX3C_ysq3croApE2Hp6IfC0svfwmbc8CB83NB-D0Qt-6rEXiB5wyROHCvOfz2Ir0-qqkWpec72B576eJg68J4VWtNEC5u5nFSIy9QLYdbv7iOw04npKWJISjaokwAtstGZxqdJSsCD5MI6gQLjqmy2lYxQktLhSowa-SBQPbrZNKFGvSGq99ix3sQ1lq3pk_Svqbd-J8swRm7jkgH4"/>
+</div>
+<div class="w-full md:w-1/2">
+<span class="text-primary font-bold tracking-widest text-sm uppercase">Signature Blend</span>
+<h3 class="text-5xl font-headline text-on-surface mt-4 mb-8 leading-tight">The Art of the Pour</h3>
+<p class="text-lg text-on-surface-variant mb-10 leading-relaxed">Our baristas are artisans, trained in the delicate balance of temperature, pressure, and timing. We treat coffee like fine wine—analyzing the terroir, the roast profile, and the aromatic notes to deliver a cup that transcends the ordinary.</p>
+<ul class="space-y-6 mb-10">
+<li class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">verified</span><span class="text-on-surface font-medium">Ethically Sourced Single-Origin Beans</span></li>
+<li class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">temp_preferences_custom</span><span class="text-on-surface font-medium">Precision Temperature Control Architecture</span></li>
+<li class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">palette</span><span class="text-on-surface font-medium">Artisanal Visual Presentation</span></li>
+</ul>
+</div>
+</div>
+</section>
+<section class="relative h-[70vh] md:h-[819px] flex items-center justify-center overflow-hidden bg-black" id="videoSection">
+<video id="mainVideo" class="w-full h-full object-cover" controls playsinline preload="none">
+<source src="assets/20131338-sd_426_240_25fps.mp4" type="video/mp4">
+</video>
+</section>
+<section class="py-32 px-6 bg-surface" id="menu">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-5xl font-headline text-primary mb-4">Curated Selections</h2>
+<p class="text-on-surface-variant font-body">A sensory guide to our current seasonal offerings.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group bg-surface-container-low p-8 rounded-2xl relative overflow-hidden transition-all duration-500 hover:shadow-xl">
+<div class="relative z-10">
+<div class="w-40 h-40 mb-8 -ml-12 -mt-12 rounded-full overflow-hidden shadow-xl border-4 border-surface group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" width="160" height="160" loading="lazy" alt="vibrant matcha latte with complex floral foam art on a wooden saucer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5IUTZdOFfQoTQJD5fker-_jDJXIjMh115-mXCYU010R282wboXP8BSrfjny7goQIAn0zEv4H4ciMs1LNmSYcI1TToLu06CBdMT4tqHISyqfmoVQsWwq3U6JJSaqtWMRHra0uJnSLDLspArjr8QnmzyNA6TYRQQNIx9iXP0antNnBFPr_x8c798QZkEjI_vRYr1yxRpSJICLR5D1jIzMNxqvML69oxoOGS1YcnUeAu_DYBZ-4U3VzsV7UNBYfVeex_FQ6fmoTi"/>
+</div>
+<h4 class="text-2xl font-headline text-on-surface mb-3">Velvet Matcha</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Ceremonial grade Uji matcha whisked into a silky micro-foam of organic oat milk.</p>
+</div>
+</div>
+<div class="group bg-surface-container-high p-8 rounded-2xl relative overflow-hidden transition-all duration-500 hover:shadow-xl md:translate-y-12">
+<div class="relative z-10">
+<div class="w-40 h-40 mb-8 -ml-12 -mt-12 rounded-full overflow-hidden shadow-xl border-4 border-surface group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" width="160" height="160" loading="lazy" alt="flaky golden almond croissant dusted with powdered sugar on a ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBPuOJP0vILNRWY0kBkGqlpuqE0D7u2W7OzTK-yqvrwL4Pk4puCrtYyKDv8zqmNBS-Zy8rf3OEB3AIYkxYeRZ61mMc1rNrSZWn3ZQrvuHI3jOc7EI9o3Uhonn361CGBdG-4C45ZW21SzshfycpcYxvIEaQZqoOvk-kIgtCr643eWcJb_R8PCz1eqBUYBARh32JdqNlvrv8Q4NJZ-cQVYu4Ivx9WD9Ao_sbCXbNrBT7VQqQ-17xCRsXOmDW9onFG1iE1fIB2pWP"/>
+</div>
+<h4 class="text-2xl font-headline text-on-surface mb-3">Amande Croissant</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">72-hour fermented pastry dough, filled with Sicilian almond cream and toasted petals.</p>
+</div>
+</div>
+<div class="group bg-surface-container-low p-8 rounded-2xl relative overflow-hidden transition-all duration-500 hover:shadow-xl">
+<div class="relative z-10">
+<div class="w-40 h-40 mb-8 -ml-12 -mt-12 rounded-full overflow-hidden shadow-xl border-4 border-surface group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" width="160" height="160" loading="lazy" alt="tall crystal glass of nitro cold brew coffee with a thick creamy head and orange zest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9TGxMSazZhZKTaqXNXzyrb5FbMMpif4JvKqkWP4lO6x_2pyzFd9iRFzkuOuTWrT_tCd9okc5VbGoZdRTCfKBO8T-gtHCuvH-3iw_TAYtYE-JTTN8vpsihuEeQOik0mxVXl8mVEH18U5t4BG3KD8xNvpZgfIQLDW_Q643F7-a2MnRwV9Q_TadhAIO93AG9N1quIZyc_kHnadVWTYdKgA9qjoJeqliX5bMrX40Cn0nGOd7f3iCR3dLTQFxbhpiYH7-Ab1wmsaq1"/>
+</div>
+<h4 class="text-2xl font-headline text-on-surface mb-3">Nitro Sommelier</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Slow-dripped for 18 hours, infused with nitrogen for a stout-like creamy texture.</p>
+</div>
+</div>
+</div>
+<div class="mt-24 text-center">
+<a class="inline-block border-b-2 border-primary pb-1 text-primary font-bold tracking-widest uppercase text-sm hover:text-on-surface-variant hover:border-on-surface-variant transition-all" href="assets/LUcAF Menu.pptx" download>Download Full Menu</a>
+</div>
+</div>
+</section>
+<section class="py-24 bg-surface-container-lowest" id="gallery">
+<div class="max-w-[1400px] mx-auto px-6">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="space-y-4">
+<img class="w-full rounded-xl object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700" width="300" height="400" loading="lazy" alt="interior view of minimalist wood coffee bar with copper accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQipgy9Mwv7W0RI_KTLxcKAiHz_G6cM0T5V7sHQq4I81FEzvXFu0KrhZWdTGQyUBPtPIv_yenTgGZ1sIpJgUkAf1cE0wwU9M9lmMZbG-AyobFBPclv8KqAQ6_s4mZvutuPBSBxmOhMos_TO6pVPGy2MlMR3E4Hn7SS0orZzIryPAYXuW-2Iu6HEl-5rJ2li9qp1Y8lk2iIJnEF3TFtUB4Pbb4_oya3SslvF0O6QDEJ504g2Jq05Fr0suTFOVn36qVoE7pLjCt2"/>
+<img class="w-full rounded-xl object-cover aspect-square hover:scale-105 transition-transform duration-700" width="300" height="300" loading="lazy" alt="aesthetic overhead shot of coffee and book on marble table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSPYNZGC8Q4c8MNclvAvQGjib9tZFu_qp2_FLxCRUnkEcxjfGgz35h5pOb9-6G3T1wihDLuDSlNusGhTd3XoeDuqkxVb3-XGuDBShCJX4ViVI7Iv8N0AEXWeqk29pOi1Xp9pnBFHpPwsUhhD_nOUsSFuCCd3It--SOj_qKWVGQRwXy600S4SZV7TjT4lAQyAOfJrhBEDwa5ioW7HUH3M44bg2bP9Mnk9fOubE-DXVuQwhisk3CDX6jDvBXzAKbypYNRHTMiTb-"/>
+</div>
+<div class="space-y-4 pt-12">
+<img class="w-full rounded-xl object-cover aspect-square hover:scale-105 transition-transform duration-700" width="300" height="300" loading="lazy" alt="detailed shot of roasted coffee beans in a wooden scoop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA64qi-CHzCvc4RCKQA7FDrw8iLWCq-_4pZ61m1JjK752UIhbq3ungMCRVsULOTNCr_0dWk6PLDuQEias-EDzOWnz_bFe410wEpRZLY1Bh_jft0XVkv7aa3AzDAZFJB2B6qK6V7Fbf3bCm5dgMqu5rMBVDKCaavC0BBeaH_z9WfdwY0m_fSP3uwqETbrKOsRKYeCR5Uu6hnwBX624CU_ToDkUqgkkMKB1FXZ0swobYsGAh1XSfMSdQscYmgUx4TwbMwo7fFrR5E"/>
+<img class="w-full rounded-xl object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700" width="300" height="400" loading="lazy" alt="barista meticulously pouring water into a pour-over dripper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5hfjzrryTHAiX5AmEyBOLHnd1OfUm1e8o0pfuFlS4c_jGM5NC2yPf-m6ZppoOEbM9bVA4cuMDkW08e1hxI1UiztlGPMtc8mrXu1aNGhDnfV6TSEN7Q5oQDsY9hpE-7IeYpOEysalCc2pszle6TNbUU6dRRTLcsN009EQReaI3TSAgr53u3jJjqE19NLQIWVUYW8oJZ5A_lT_xNghPzNa3paAlEC0NP5ae7ZOX51bOiDEHioCShyXf_fVdeXIUxlWep9E9UnGw"/>
+</div>
+<div class="space-y-4">
+<img class="w-full rounded-xl object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700" width="300" height="400" loading="lazy" alt="luxury cafe exterior with large glass windows at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR7DX-1u2KW5fAx3E11xQpKJw6ozjmtda_jg9UyN8f-D9TDbJ7o1BWXS1mbMjM8mIqxSQNYsC8LIJb0hY7WgHqyLHSANfmuokhzXpe4MwVArcqsSZEXjoD0a0rhvs0p9lGsJf3_dhR_mrWd6J9eM3a-a-bHAtlk8BbbGBv929NaZO7Ul1YnG_ktumuFTVkyM4VmnR9c5I3H0IOHYF9Rj20DtIxJu6Q8EXElouYNap0LId5V3G05gOSZ8LVGsv29BX0sbxmT2km"/>
+<img class="w-full rounded-xl object-cover aspect-square hover:scale-105 transition-transform duration-700" width="300" height="300" loading="lazy" alt="lifestyle shot of a couple enjoying coffee in a sunlit corner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuAvpGm9z9JtLP40eChYKMR6ZsxJKNAQVW0wU4vRZl2lGJp3xhID81kfph3DZJqqRsuVIjUJhg_7jjvjaAsDZTW_H6aB5tYI4eXoy0-GnzK59yCLD7mHhe-WZl6eqIZTcfw8Q9og7g8QONVZzH-jeBgDGMG7nJmQ74Zqw8GWT7IeDS5sPacNGWwLnpV0IlvVB2xC5AAjr-ojNluzEeoZRA-PaxavMhmUzaLvMo0JtdiGGtfA3qfz5sz3Bxk8Q_YS2sRaLk9leL"/>
+</div>
+<div class="space-y-4 pt-8">
+<img class="w-full rounded-xl object-cover aspect-square hover:scale-105 transition-transform duration-700" width="300" height="300" loading="lazy" alt="close-up of a signature pastry with gold leaf garnish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa9etaJyd8Cb3bgLf98PaY1j1tWJTTaBuhSst8jwKbuxk6mN5W3C6w3a6Ra0Xzhi-28TmuibXo6DcWCvFzLx14Om-0LiDvHDTqn4s49SPs9tpuSulmMm99peMQeViOLiJP-ME6pXVJ9DD0htRumYwPImaWYRKnZloA4Q7DE6d8-H_N_QV4nf3WbLdouWecvhfAw56E1nj3r0a8vadQORwm6IoUdCzfKDQ0mmDMcwe7d1uqX6tXkW6BpUYiLYqgTYrhnN4Csppn"/>
+<img class="w-full rounded-xl object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700" width="300" height="400" loading="lazy" alt="wide shot of high ceiling cafe with modern chandeliers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8PQgMwgCzzfjUgk6hfOt9Ps1v0R5NKXEywyvQKNTUV7yzoYZ-i9gie2LbS91mwqdrFJC1YPea2-mnNxJFQYEjwyNHpJkNB0VVmgUZBvTgi3sDqF_WCRye245k5sogR7MslaaDvUHQLJTz8DvGAlxyqdvWM6fhGEMXEL5fH9w4EYtYM-0DpgcLKBuDbt3EXPB9Abh0P7WjyEDFxxAPTdyYfzF_imxU8uiEOpr41iVv4kG7uXLy6X4KZyP3Af0zycjle0J0sWLQ"/>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-surface">
+<div class="max-w-5xl mx-auto px-6">
+<div class="text-center mb-16">
+<span class="material-symbols-outlined text-primary-container !text-5xl" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div class="italic text-2xl font-headline text-on-surface leading-relaxed border-l-4 border-primary-container pl-8">"LUcAF is the quietest luxury I've found in the city. Every visit feels like a masterclass in coffee appreciation."<div class="mt-6 not-italic font-body text-sm font-bold tracking-widest uppercase text-on-surface-variant">— Julianne V.</div></div>
+<div class="italic text-2xl font-headline text-on-surface leading-relaxed border-l-4 border-primary-container pl-8">"The attention to detail—from the weight of the ceramic cups to the notes in the espresso—is simply unparalleled."<div class="mt-6 not-italic font-body text-sm font-bold tracking-widest uppercase text-on-surface-variant">— Marcus Thorne</div></div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-surface-container-low" id="contact">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-5xl font-headline text-primary mb-10">Find Your Sanctuary</h2>
+<div class="space-y-8">
+<div class="flex gap-6"><span class="material-symbols-outlined text-primary">location_on</span><div><h5 class="font-bold text-on-surface mb-1">Our Location</h5><p class="text-on-surface-variant">1224 Sensory Lane, Suite 100, Artisan District</p></div></div>
+<div class="flex gap-6"><span class="material-symbols-outlined text-primary">schedule</span><div><h5 class="font-bold text-on-surface mb-1">Ritual Hours</h5><p class="text-on-surface-variant">Mon – Fri: 07:00 – 20:00</p><p class="text-on-surface-variant">Sat – Sun: 08:00 – 21:00</p></div></div>
+<div class="flex gap-6"><span class="material-symbols-outlined text-primary">mail</span><div><h5 class="font-bold text-on-surface mb-1">Inquiries</h5><p class="text-on-surface-variant">hello@lucafcafe.com</p></div></div>
+</div>
+<button class="mt-12 bg-primary text-on-primary px-10 py-4 rounded-full font-bold flex items-center gap-3 hover:shadow-xl transition-all"><span>Get Directions</span><span class="material-symbols-outlined">north_east</span></button>
+</div>
+<div class="h-[500px] rounded-3xl overflow-hidden shadow-2xl relative">
+<iframe class="w-full h-full lazy-iframe" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.292292615674389!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sEiffel%20Tower!5e0!3m2!1sen!2sfr!4v1645000000000!5m2!1sen!2sfr" width="600" height="450" style="border:0;" allowfullscreen loading="lazy"></iframe>
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+</div>
+</div>
+</section>
+<footer class="w-full rounded-t-3xl bg-[#fff8f7]">
+<div class="flex flex-col items-center gap-8 py-12 px-6 w-full text-center max-w-7xl mx-auto">
+<a class="text-xl font-serif text-[#ad3233]" href="#">LUcAF</a>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12">
+<a class="text-[#211a1a]/70 hover:text-[#ad3233] transition-all" href="#">Privacy Policy</a>
+<a class="text-[#211a1a]/70 hover:text-[#ad3233] transition-all" href="#">Terms of Service</a>
+<a class="text-[#211a1a]/70 hover:text-[#ad3233] transition-all" href="#">Contact Us</a>
+<a class="text-[#211a1a]/70 hover:text-[#ad3233] transition-all" href="#">Locations</a>
+</div>
+<div class="flex gap-6 mt-4">
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-primary hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+</div>
+<p class="text-[#211a1a]/70 text-sm mt-8 border-t border-outline-variant/30 pt-8 w-full">© 2024 LUcAF. Crafted for the Sensory Sommelier.</p>
+</div>
+</footer>
+<div id="bookingModal" class="fixed inset-0 z-50 hidden">
+<div class="absolute inset-0 bg-black/60 backdrop-blur-sm" id="bookingOverlay"></div>
+<div class="flex items-center justify-center min-h-screen p-4">
+<div class="relative bg-surface rounded-3xl shadow-2xl max-w-lg w-full p-8 transform scale-95 opacity-0 transition-all duration-500" id="bookingContent">
+<button id="closeBooking" class="absolute top-4 right-4 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined !text-3xl">close</span></button>
+<div class="text-center mb-8">
+<h3 class="text-3xl font-headline text-primary mb-2">Reserve Your Table</h3>
+<p class="text-on-surface-variant">Experience the LUcAF difference</p>
+</div>
+<form id="bookingForm" class="space-y-5">
+<div><label class="block text-sm font-medium text-on-surface mb-2">Full Name</label><input type="text" name="name" required class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-surface" placeholder="Enter your name"></div>
+<div><label class="block text-sm font-medium text-on-surface mb-2">Phone Number</label><input type="tel" name="phone" required class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-surface" placeholder="+1 (555) 000-0000"></div>
+<div class="grid grid-cols-2 gap-4">
+<div><label class="block text-sm font-medium text-on-surface mb-2">Date</label><input type="date" name="date" required class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-surface"></div>
+<div><label class="block text-sm font-medium text-on-surface mb-2">Time</label><select name="time" required class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-surface"><option value="">Select time</option><option>07:00 AM</option><option>08:00 AM</option><option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>01:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option><option>05:00 PM</option><option>06:00 PM</option><option>07:00 PM</option><option>08:00 PM</option></select></div>
+</div>
+<div><label class="block text-sm font-medium text-on-surface mb-2">Number of Guests</label><select name="guests" required class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-surface"><option value="">Select guests</option><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>7+ Guests</option></select></div>
+<button type="submit" class="w-full bg-primary text-on-primary py-4 rounded-full font-bold text-lg hover:bg-primary-container transition-all duration-300 hover:shadow-lg hover:shadow-primary/30 mt-4">Confirm Reservation</button>
+</form>
+</div>
+</div>
+</div>
+<div id="bookingSuccess" class="fixed inset-0 z-50 hidden">
+<div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+<div class="flex items-center justify-center min-h-screen p-4">
+<div class="relative bg-surface rounded-3xl shadow-2xl max-w-md w-full p-10 text-center transform scale-95 opacity-0 transition-all duration-500" id="successContent">
+<div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6"><span class="material-symbols-outlined text-primary !text-5xl">check_circle</span></div>
+<h3 class="text-3xl font-headline text-primary mb-3">Reservation Confirmed!</h3>
+<p class="text-on-surface-variant mb-6">Thank you for choosing LUcAF. We look forward to welcoming you.</p>
+<button id="closeSuccess" class="bg-primary text-on-primary px-8 py-3 rounded-full font-bold hover:bg-primary-container transition-all">Done</button>
+</div>
+</div>
+</div>
+</body>
